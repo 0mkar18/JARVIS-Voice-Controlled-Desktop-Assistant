@@ -38,5 +38,5 @@ A Python-based voice assistant that performs a wide range of desktop automation 
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/Aditya-Patil0801/Jarvis-Desktop_Assistant.git
+git clone https://github.com/0mkar18/JARVIS-Voice-Controlled-Desktop-Assistant.git
 cd Jarvis-Desktop_Assistant
